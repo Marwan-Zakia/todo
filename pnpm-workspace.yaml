@@ -1,0 +1,9 @@
+allowBuilds:
+  '@firebase/util': true
+  protobufjs: true
+  esbuild: true
+  sharp: false
+  unrs-resolver: false
+overrides:
+  # Same fix as know-me-more: jwks-rsa 4 require()s jose 6 (ESM-only); jose 5 has a CommonJS build.
+  'jwks-rsa>jose': ^5.10.0

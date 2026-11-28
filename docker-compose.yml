@@ -1,0 +1,14 @@
+# Local Postgres for development: `docker compose up -d`
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: todo
+      POSTGRES_PASSWORD: todo
+      POSTGRES_DB: todo
+    ports:
+      - "54330:5432"
+    volumes:
+      - todo-pg:/var/lib/postgresql/data
+volumes:
+  todo-pg:
